@@ -1,0 +1,6 @@
+[
+	{ "name": "u_ringed_saturn", "label": "Golden Saturn", "rarity": "rare", "tags": ["universe", "planet", "space"] },
+	{ "name": "u_retro_rocket", "label": "Starlight Rocket", "rarity": "common", "tags": ["universe", "rocket", "space"] },
+	{ "name": "u_shooting_star", "label": "Comet Wish", "rarity": "common", "tags": ["universe", "moon", "star"] },
+	{ "name": "u_spiral_galaxy", "label": "Emerald Nebula", "rarity": "founder", "tags": ["universe", "galaxy", "cosmos"] }
+]

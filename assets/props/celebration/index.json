@@ -1,0 +1,8 @@
+[
+	{ "name": "champagne_bottle", "label": "Champagne Bottle", "tags": ["new year", "party", "champagne"], "widthPct": 34 },
+	{ "name": "champagne_flutes", "label": "Champagne Flutes", "tags": ["new year", "cheers", "glasses"], "widthPct": 38 },
+	{ "name": "firework_burst", "label": "Firework Burst", "tags": ["new year", "fireworks", "gold"], "widthPct": 48 },
+	{ "name": "party_balloons", "label": "Party Balloons", "tags": ["birthday", "party", "balloons"], "widthPct": 36 },
+	{ "name": "flower_bouquet", "label": "Rose Bouquet", "tags": ["flowers", "roses", "love"], "widthPct": 40 },
+	{ "name": "gift_box", "label": "Wrapped Gift", "tags": ["gift", "present", "birthday"], "widthPct": 34, "anchorY": "bottom" }
+]

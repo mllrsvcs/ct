@@ -1,0 +1,23 @@
+[
+	{ "name": "hot_air_balloon", "label": "Hot Air Balloon", "tags": ["balloon", "travel", "adventure"], "widthPct": 36 },
+	{ "name": "brass_lantern", "label": "Brass Lantern", "tags": ["lantern", "light", "cozy", "vintage"], "widthPct": 28, "anchorY": "bottom" },
+	{ "name": "paper_boat", "label": "Origami Boat", "tags": ["boat", "sea", "summer", "origami"], "widthPct": 36 },
+	{ "name": "theater_masks", "label": "Theater Masks", "tags": ["theater", "drama", "masks", "gold"], "widthPct": 38 },
+	{ "name": "golden_crown", "label": "Royal Crown", "tags": ["crown", "king", "queen", "gold"], "widthPct": 32 },
+	{ "name": "brass_compass", "label": "Brass Compass", "tags": ["travel", "compass", "adventure", "gold"], "widthPct": 30 },
+	{ "name": "vintage_suitcases", "label": "Travel Suitcases", "tags": ["travel", "vacation", "luggage", "adventure"], "widthPct": 38, "anchorY": "bottom" },
+	{ "name": "acoustic_guitar", "label": "Acoustic Guitar", "tags": ["music", "guitar", "concert", "art"], "widthPct": 36 },
+	{ "name": "brass_gramophone", "label": "Gramophone", "tags": ["music", "vintage", "gramophone", "gold"], "widthPct": 36, "anchorY": "bottom" },
+	{ "name": "magnifying_glass", "label": "Magnifying Glass", "tags": ["mystery", "detective", "brass", "curiosity"], "widthPct": 32 },
+	{ "name": "ribbon_storybooks", "label": "Storybooks Stack", "tags": ["books", "reading", "graduation", "study"], "widthPct": 36, "anchorY": "bottom" },
+	{ "name": "retro_bellows_camera", "label": "Vintage Camera", "tags": ["photo", "camera", "memories", "travel"], "widthPct": 34 },
+	{ "name": "message_bottle", "label": "Message in a Bottle", "tags": ["sea", "letter", "ocean", "secret"], "widthPct": 32 },
+	{ "name": "golden_hourglass", "label": "Golden Hourglass", "tags": ["time", "new year", "sand", "vintage"], "widthPct": 28, "anchorY": "bottom" },
+	{ "name": "quill_and_inkwell", "label": "Quill & Inkwell", "tags": ["writing", "letter", "author", "theater"], "widthPct": 32, "anchorY": "bottom" },
+	{ "name": "filigree_skeleton_key", "label": "Ornate Key", "tags": ["key", "secret", "gold", "housewarming"], "widthPct": 30 },
+	{ "name": "theater_popcorn", "label": "Theater Popcorn", "tags": ["cinema", "theater", "movie", "party"], "widthPct": 30, "anchorY": "bottom" },
+	{ "name": "sailing_galleon", "label": "Sailing Ship", "tags": ["ship", "sea", "voyage", "travel"], "widthPct": 40 },
+	{ "name": "music_notes_baton", "label": "Music & Baton", "tags": ["music", "symphony", "notes", "celebration"], "widthPct": 38 },
+	{ "name": "crystal_globe", "label": "Crystal Globe", "tags": ["magic", "fortune", "mystic", "theater"], "widthPct": 32, "anchorY": "bottom" },
+	{ "name": "twin_bell_clock", "label": "Twin-Bell Clock", "tags": ["time", "morning", "clock", "retro"], "widthPct": 30, "anchorY": "bottom" }
+]

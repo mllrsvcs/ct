@@ -1,0 +1,18 @@
+[
+	{ "name": "wedding_rings", "label": "Wedding Rings", "tags": ["wedding", "rings", "love", "marriage"], "widthPct": 34 },
+	{ "name": "wax_love_letter", "label": "Sealed Love Letter", "tags": ["love", "letter", "valentine", "heart"], "widthPct": 34 },
+	{ "name": "heart_swans", "label": "Heart Swans", "tags": ["wedding", "swans", "love", "romance"], "widthPct": 42, "anchorY": "bottom" },
+	{ "name": "rose_arch", "label": "Floral Rose Arch", "tags": ["wedding", "arch", "roses", "flowers"], "widthPct": 76, "anchorY": "bottom" },
+	{ "name": "heart_padlock_key", "label": "Love Lock & Key", "tags": ["love", "lock", "key", "valentine"], "widthPct": 34 },
+	{ "name": "heart_balloons", "label": "Heart Balloons", "tags": ["valentine", "heart", "balloons", "love"], "widthPct": 36 },
+	{ "name": "cupid_bow_arrow", "label": "Cupid's Bow", "tags": ["valentine", "cupid", "arrow", "love"], "widthPct": 38 },
+	{ "name": "rose_champagne_bucket", "label": "Rosé Champagne", "tags": ["wedding", "champagne", "celebration", "toast"], "widthPct": 34, "anchorY": "bottom" },
+	{ "name": "chocolate_heart_box", "label": "Heart Chocolates", "tags": ["valentine", "chocolate", "gift", "sweet"], "widthPct": 34 },
+	{ "name": "white_doves", "label": "Wedding Doves", "tags": ["wedding", "doves", "birds", "peace"], "widthPct": 40 },
+	{ "name": "single_crimson_rose", "label": "Crimson Rose", "tags": ["rose", "flower", "valentine", "love"], "widthPct": 28 },
+	{ "name": "floral_birdcage", "label": "Floral Birdcage", "tags": ["wedding", "vintage", "flowers", "garden"], "widthPct": 32, "anchorY": "bottom" },
+	{ "name": "wedding_cake", "label": "Wedding Cake", "tags": ["wedding", "cake", "celebration"], "widthPct": 40, "anchorY": "bottom" },
+	{ "name": "gold_locket", "label": "Golden Locket", "tags": ["love", "locket", "gold", "gift"], "widthPct": 30 },
+	{ "name": "heart_garland", "label": "Heart Garland", "tags": ["valentine", "garland", "hearts", "banner"], "widthPct": 96, "anchorY": "top" },
+	{ "name": "love_lantern", "label": "Heart Lantern", "tags": ["love", "lantern", "candle", "cozy"], "widthPct": 28, "anchorY": "bottom" }
+]

@@ -1,0 +1,6 @@
+[
+	{ "name": "t_brass_compass", "label": "Navigator Compass", "rarity": "common", "tags": ["travel", "compass", "adventure"] },
+	{ "name": "t_steam_express", "label": "Alpine Express", "rarity": "rare", "tags": ["travel", "train", "vintage"] },
+	{ "name": "t_ocean_galleon", "label": "Trade Winds Galleon", "rarity": "common", "tags": ["travel", "ship", "ocean"] },
+	{ "name": "t_sunset_biplane", "label": "Horizon Aviator", "rarity": "founder", "tags": ["travel", "airplane", "sky"] }
+]

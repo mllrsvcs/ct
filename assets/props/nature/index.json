@@ -1,0 +1,7 @@
+[
+	{ "name": "paper_mountains", "label": "Snow Mountains", "tags": ["mountains", "hills", "landscape", "winter"], "widthPct": 105 },
+	{ "name": "pine_trees", "label": "Pine Trees", "tags": ["trees", "forest", "nature", "winter"], "widthPct": 44 },
+	{ "name": "crescent_moon", "label": "Crescent Moon", "tags": ["moon", "night", "stars", "sky"], "widthPct": 32, "anchorY": "center" },
+	{ "name": "paper_cloud", "label": "Paper Cloud", "tags": ["cloud", "sky", "soft"], "widthPct": 42, "anchorY": "center" },
+	{ "name": "golden_sun", "label": "Golden Sun", "tags": ["sun", "summer", "warm", "day"], "widthPct": 34, "anchorY": "center" }
+]

@@ -1,0 +1,18 @@
+[
+	{ "name": "red_palace_lantern", "label": "Palace Lantern", "tags": ["lunar", "chinese new year", "lantern", "red"], "widthPct": 30, "anchorY": "top" },
+	{ "name": "dragon_dance_head", "label": "Festival Dragon", "tags": ["lunar", "dragon", "chinese new year", "gold"], "widthPct": 44 },
+	{ "name": "gold_red_envelope", "label": "Lucky Red Envelope", "tags": ["lunar", "hongbao", "gift", "red"], "widthPct": 30 },
+	{ "name": "plum_blossom_branch", "label": "Plum Blossom", "tags": ["lunar", "blossom", "spring", "flowers"], "widthPct": 46 },
+	{ "name": "red_firecrackers", "label": "Festive Firecrackers", "tags": ["lunar", "firecrackers", "celebration", "red"], "widthPct": 28, "anchorY": "top" },
+	{ "name": "lucky_gold_coins", "label": "Prosperity Coins", "tags": ["lunar", "coins", "luck", "gold"], "widthPct": 30 },
+	{ "name": "golden_lucky_cat", "label": "Golden Lucky Cat", "tags": ["lunar", "cat", "luck", "gold"], "widthPct": 32, "anchorY": "bottom" },
+	{ "name": "painted_folding_fan", "label": "Silk Folding Fan", "tags": ["lunar", "fan", "art", "gold"], "widthPct": 40 },
+	{ "name": "jade_knot_pendant", "label": "Jade Luck Pendant", "tags": ["lunar", "jade", "luck", "charm"], "widthPct": 28, "anchorY": "top" },
+	{ "name": "bamboo_dumplings", "label": "Dim Sum Steamer", "tags": ["lunar", "food", "feast", "dumplings"], "widthPct": 36, "anchorY": "bottom" },
+	{ "name": "prosperity_mandarins", "label": "Mandarin Oranges", "tags": ["lunar", "oranges", "luck", "fruit"], "widthPct": 32, "anchorY": "bottom" },
+	{ "name": "pagoda_pavilion", "label": "Golden Pagoda", "tags": ["lunar", "pagoda", "architecture", "temple"], "widthPct": 46, "anchorY": "bottom" },
+	{ "name": "red_crowned_crane", "label": "Imperial Crane", "tags": ["lunar", "crane", "bird", "harmony"], "widthPct": 40 },
+	{ "name": "imperial_tea_set", "label": "Ceremonial Tea Set", "tags": ["lunar", "tea", "harmony", "gold"], "widthPct": 38, "anchorY": "bottom" },
+	{ "name": "crimson_luck_knot", "label": "Endless Luck Knot", "tags": ["lunar", "knot", "luck", "red"], "widthPct": 26, "anchorY": "top" },
+	{ "name": "auspicious_clouds", "label": "Golden Clouds", "tags": ["lunar", "clouds", "sky", "gold"], "widthPct": 44 }
+]

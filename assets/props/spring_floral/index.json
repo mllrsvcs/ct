@@ -1,0 +1,18 @@
+[
+	{ "name": "cherry_blossom_branch", "label": "Cherry Blossom", "tags": ["spring", "blossom", "pink", "flowers"], "widthPct": 48 },
+	{ "name": "paper_butterflies", "label": "Paper Butterflies", "tags": ["spring", "butterflies", "nature", "summer"], "widthPct": 34 },
+	{ "name": "easter_bunny", "label": "Easter Bunny", "tags": ["easter", "bunny", "rabbit", "spring"], "widthPct": 32, "anchorY": "bottom" },
+	{ "name": "easter_egg_basket", "label": "Easter Basket", "tags": ["easter", "eggs", "basket", "spring"], "widthPct": 38, "anchorY": "bottom" },
+	{ "name": "golden_sunflower", "label": "Golden Sunflower", "tags": ["summer", "sunflower", "flower", "yellow"], "widthPct": 34, "anchorY": "bottom" },
+	{ "name": "flower_watering_can", "label": "Flower Watering Can", "tags": ["garden", "spring", "flowers", "thank you"], "widthPct": 38, "anchorY": "bottom" },
+	{ "name": "garden_birdhouse", "label": "Garden Birdhouse", "tags": ["spring", "bird", "garden", "nature"], "widthPct": 34, "anchorY": "bottom" },
+	{ "name": "pastel_rainbow", "label": "Pastel Rainbow", "tags": ["rainbow", "spring", "hope", "clouds"], "widthPct": 52 },
+	{ "name": "painted_easter_eggs", "label": "Painted Eggs", "tags": ["easter", "eggs", "spring", "pastel"], "widthPct": 34, "anchorY": "bottom" },
+	{ "name": "lavender_sprigs", "label": "Lavender Bundle", "tags": ["flowers", "lavender", "thank you", "calm"], "widthPct": 30 },
+	{ "name": "clover_ladybug", "label": "Lucky Ladybug", "tags": ["luck", "ladybug", "spring", "nature"], "widthPct": 30 },
+	{ "name": "hatching_chick", "label": "Easter Chick", "tags": ["easter", "chick", "cute", "spring"], "widthPct": 28, "anchorY": "bottom" },
+	{ "name": "spring_flower_pot", "label": "Spring Flower Pot", "tags": ["spring", "flowers", "pot", "garden"], "widthPct": 32, "anchorY": "bottom" },
+	{ "name": "golden_honeybee", "label": "Golden Honeybee", "tags": ["bee", "nature", "spring", "summer"], "widthPct": 30 },
+	{ "name": "floral_vine_garland", "label": "Floral Garland", "tags": ["flowers", "garland", "spring", "banner"], "widthPct": 96, "anchorY": "top" },
+	{ "name": "daisy_sun_hat", "label": "Daisy Sun Hat", "tags": ["summer", "hat", "flowers", "sun"], "widthPct": 38 }
+]

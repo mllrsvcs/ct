@@ -1,0 +1,6 @@
+[
+	{ "name": "a_woodland_fox", "label": "Autumn Fox", "rarity": "common", "tags": ["animals", "fox", "forest"] },
+	{ "name": "a_royal_stag", "label": "Starlight Stag", "rarity": "rare", "tags": ["animals", "deer", "forest"] },
+	{ "name": "a_meadow_bee", "label": "Golden Honeybee", "rarity": "common", "tags": ["animals", "bee", "spring"] },
+	{ "name": "a_sapphire_swan", "label": "Sapphire Swan", "rarity": "founder", "tags": ["animals", "swan", "royal"] }
+]

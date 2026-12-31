@@ -1,0 +1,18 @@
+[
+	{ "name": "golden_crescent_star", "label": "Crescent & Star", "tags": ["ramadan", "eid", "moon", "star", "gold"], "widthPct": 36 },
+	{ "name": "fanous_lantern", "label": "Fanous Lantern", "tags": ["ramadan", "eid", "lantern", "light"], "widthPct": 30 },
+	{ "name": "mosque_silhouette", "label": "Grand Mosque", "tags": ["ramadan", "eid", "mosque", "architecture"], "widthPct": 58, "anchorY": "bottom" },
+	{ "name": "moon_star_garland", "label": "Moon & Star Garland", "tags": ["ramadan", "eid", "garland", "banner"], "widthPct": 96, "anchorY": "top" },
+	{ "name": "arabic_dallah_pot", "label": "Golden Dallah", "tags": ["eid", "coffee", "hospitality", "gold"], "widthPct": 36, "anchorY": "bottom" },
+	{ "name": "dates_brass_platter", "label": "Platter of Dates", "tags": ["ramadan", "iftar", "dates", "feast"], "widthPct": 38, "anchorY": "bottom" },
+	{ "name": "eid_gift_envelope", "label": "Eidiya Envelope", "tags": ["eid", "gift", "envelope", "emerald"], "widthPct": 32 },
+	{ "name": "geometric_rosette", "label": "Geometric Star", "tags": ["ramadan", "eid", "pattern", "medallion"], "widthPct": 36 },
+	{ "name": "incense_mabkhara", "label": "Brass Mabkhara", "tags": ["eid", "incense", "cozy", "gold"], "widthPct": 30, "anchorY": "bottom" },
+	{ "name": "desert_dunes", "label": "Desert Dunes", "tags": ["ramadan", "desert", "landscape", "dunes"], "widthPct": 105, "anchorY": "bottom" },
+	{ "name": "date_palm_tree", "label": "Date Palm", "tags": ["ramadan", "palm", "tree", "nature"], "widthPct": 36, "anchorY": "bottom" },
+	{ "name": "book_on_stand", "label": "Carved Book Stand", "tags": ["ramadan", "book", "peace", "wisdom"], "widthPct": 34, "anchorY": "bottom" },
+	{ "name": "eid_balloons", "label": "Eid Balloons", "tags": ["eid", "balloons", "celebration", "party"], "widthPct": 36 },
+	{ "name": "baklava_tray", "label": "Baklava Sweets", "tags": ["eid", "sweets", "baklava", "feast"], "widthPct": 38, "anchorY": "bottom" },
+	{ "name": "hanging_star_lantern", "label": "Star Lantern", "tags": ["ramadan", "eid", "lantern", "hanging"], "widthPct": 28, "anchorY": "top" },
+	{ "name": "sapphire_eid_gift", "label": "Eid Gift Box", "tags": ["eid", "gift", "present", "sapphire"], "widthPct": 32, "anchorY": "bottom" }
+]

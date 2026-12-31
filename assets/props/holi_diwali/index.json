@@ -1,0 +1,20 @@
+[
+	{ "name": "diwali_diya_lamp", "label": "Diwali Diya Lamp", "tags": ["diwali", "lamp", "light", "flame"], "widthPct": 32, "anchorY": "bottom" },
+	{ "name": "mandala_rangoli", "label": "Mandala Rangoli", "tags": ["diwali", "holi", "mandala", "flower"], "widthPct": 44 },
+	{ "name": "marigold_toran", "label": "Marigold Garland", "tags": ["diwali", "flowers", "garland", "marigold"], "widthPct": 96, "anchorY": "top" },
+	{ "name": "golden_lotus", "label": "Golden Lotus", "tags": ["diwali", "lotus", "flower", "gold"], "widthPct": 36 },
+	{ "name": "gulal_powder_bowls", "label": "Holi Gulal Bowls", "tags": ["holi", "colors", "powder", "festival"], "widthPct": 42, "anchorY": "bottom" },
+	{ "name": "holi_color_splash", "label": "Holi Color Splash", "tags": ["holi", "colors", "splash", "party"], "widthPct": 48 },
+	{ "name": "peacock_feather_fan", "label": "Peacock Fan", "tags": ["diwali", "holi", "peacock", "feather"], "widthPct": 36 },
+	{ "name": "brass_pichkari", "label": "Festive Pichkari", "tags": ["holi", "water", "celebration", "brass"], "widthPct": 38 },
+	{ "name": "kandil_lantern", "label": "Kandil Lantern", "tags": ["diwali", "lantern", "light", "hanging"], "widthPct": 30, "anchorY": "top" },
+	{ "name": "mithai_sweets_tray", "label": "Mithai Sweets", "tags": ["diwali", "holi", "sweets", "feast"], "widthPct": 38, "anchorY": "bottom" },
+	{ "name": "royal_peacock", "label": "Royal Peacock", "tags": ["diwali", "peacock", "bird", "royal"], "widthPct": 42, "anchorY": "bottom" },
+	{ "name": "temple_bells", "label": "Brass Bells", "tags": ["diwali", "bells", "gold", "hanging"], "widthPct": 30, "anchorY": "top" },
+	{ "name": "diwali_sparkler", "label": "Golden Phuljhadi", "tags": ["diwali", "sparkler", "fireworks", "light"], "widthPct": 34 },
+	{ "name": "royal_elephant", "label": "Festive Elephant", "tags": ["diwali", "holi", "elephant", "royal"], "widthPct": 40, "anchorY": "bottom" },
+	{ "name": "holi_color_pot", "label": "Holi Color Pot", "tags": ["holi", "colors", "pot", "festival"], "widthPct": 34, "anchorY": "bottom" },
+	{ "name": "sun_mandala", "label": "Sun Medallion", "tags": ["diwali", "sun", "mandala", "gold"], "widthPct": 36 }
+]
+
+

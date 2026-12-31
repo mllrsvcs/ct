@@ -1,0 +1,6 @@
+[
+	{ "name": "hot_air_balloon", "label": "Midnight Aeronaut", "rarity": "rare", "tags": ["balloon", "voyage", "rare"] },
+	{ "name": "moon_owl", "label": "Nocturnal Owl", "rarity": "rare", "tags": ["owl", "moon", "night"] },
+	{ "name": "brass_lantern", "label": "Forest Lantern", "rarity": "common", "tags": ["lantern", "forest", "light"] },
+	{ "name": "paper_boat", "label": "Paper Mariner", "rarity": "common", "tags": ["boat", "waves", "voyage"] }
+]

@@ -1,0 +1,18 @@
+[
+	{ "name": "christmas_tree", "label": "Christmas Tree", "tags": ["christmas", "tree", "winter", "star"], "widthPct": 44, "anchorY": "bottom" },
+	{ "name": "gingerbread_house", "label": "Gingerbread House", "tags": ["christmas", "gingerbread", "cozy", "winter"], "widthPct": 40, "anchorY": "bottom" },
+	{ "name": "paper_snowman", "label": "Winter Snowman", "tags": ["winter", "snowman", "snow", "christmas"], "widthPct": 34, "anchorY": "bottom" },
+	{ "name": "gift_sleigh", "label": "Santa's Sleigh", "tags": ["christmas", "sleigh", "gifts", "winter"], "widthPct": 44, "anchorY": "bottom" },
+	{ "name": "golden_reindeer", "label": "Golden Reindeer", "tags": ["christmas", "reindeer", "winter", "animals"], "widthPct": 38, "anchorY": "bottom" },
+	{ "name": "mistletoe_sprig", "label": "Mistletoe", "tags": ["christmas", "mistletoe", "kiss", "winter"], "widthPct": 30, "anchorY": "top" },
+	{ "name": "candy_canes", "label": "Candy Canes", "tags": ["christmas", "candy", "sweet"], "widthPct": 30 },
+	{ "name": "gold_bauble", "label": "Crimson Bauble", "tags": ["christmas", "ornament", "gold"], "widthPct": 28, "anchorY": "top" },
+	{ "name": "xmas_stocking", "label": "Gift Stocking", "tags": ["christmas", "stocking", "gifts"], "widthPct": 30, "anchorY": "top" },
+	{ "name": "jingle_bells", "label": "Jingle Bells", "tags": ["christmas", "bells", "holly", "gold"], "widthPct": 34 },
+	{ "name": "tree_truck", "label": "Holiday Truck", "tags": ["christmas", "truck", "tree", "winter"], "widthPct": 44, "anchorY": "bottom" },
+	{ "name": "hot_cocoa_mug", "label": "Hot Cocoa", "tags": ["winter", "cocoa", "cozy", "warm"], "widthPct": 30, "anchorY": "bottom" },
+	{ "name": "paper_snowflake", "label": "Paper Snowflake", "tags": ["winter", "snow", "snowflake", "frost"], "widthPct": 32 },
+	{ "name": "nutcracker_soldier", "label": "Nutcracker", "tags": ["christmas", "nutcracker", "theater", "classic"], "widthPct": 28, "anchorY": "bottom" },
+	{ "name": "advent_wreath", "label": "Advent Wreath", "tags": ["christmas", "candles", "wreath", "advent"], "widthPct": 38, "anchorY": "bottom" },
+	{ "name": "winter_robin", "label": "Winter Robin", "tags": ["winter", "bird", "robin", "nature"], "widthPct": 32 }
+]

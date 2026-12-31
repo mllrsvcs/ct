@@ -1,0 +1,27 @@
+{
+	"categories": [
+		{ "id": "backdrops_general", "type": "backdrop", "path": "backdrops/general", "label": "Backdrops", "defaultWidthPct": 135, "anchorX": "center", "anchorY": "center" },
+
+		{ "id": "props_birthday", "type": "prop", "path": "props/birthday", "label": "Birthday & Milestone", "defaultWidthPct": 34, "anchorX": "center", "anchorY": "center" },
+		{ "id": "props_celebration", "type": "prop", "path": "props/celebration", "label": "Celebration", "defaultWidthPct": 40, "anchorX": "center", "anchorY": "center" },
+		{ "id": "props_romance", "type": "prop", "path": "props/romance", "label": "Love & Wedding", "defaultWidthPct": 36, "anchorX": "center", "anchorY": "center" },
+		{ "id": "props_nature", "type": "prop", "path": "props/nature", "label": "Nature", "defaultWidthPct": 44, "anchorX": "center", "anchorY": "bottom" },
+		{ "id": "props_objects", "type": "prop", "path": "props/objects", "label": "Objects", "defaultWidthPct": 36, "anchorX": "center", "anchorY": "center" },
+		{ "id": "props_spring_floral", "type": "prop", "path": "props/spring_floral", "label": "Spring & Easter", "defaultWidthPct": 36, "anchorX": "center", "anchorY": "center" },
+		
+		{ "id": "props_chinese_new_year", "type": "prop", "path": "props/chinese_new_year", "label": "Chinese New Year", "defaultWidthPct": 36, "anchorX": "center", "anchorY": "center" },
+		{ "id": "props_holi_diwali", "type": "prop", "path": "props/holi_diwali", "label": "Holi & Diwali", "defaultWidthPct": 36, "anchorX": "center", "anchorY": "center" },
+		{ "id": "props_ramadan_eid", "type": "prop", "path": "props/ramadan_eid", "label": "Ramadan & Eid", "defaultWidthPct": 36, "anchorX": "center", "anchorY": "center" },
+
+		{ "id": "props_winter_xmas", "type": "prop", "path": "props/winter_xmas", "label": "Winter & Christmas", "defaultWidthPct": 36, "anchorX": "center", "anchorY": "center" },
+		{ "id": "props_new_year", "type": "prop", "path": "props/new_year", "label": "New Year & Luck", "defaultWidthPct": 34, "anchorX": "center", "anchorY": "center" }
+	],
+	"stampSets": [
+		{ "id": "founder_premiere", "path": "stamps/founder_premiere", "title": "Premiere & Founder Edition", "description": "Exclusive opening night stamps for early Card.Theater patrons." },
+		{ "id": "celestial_voyage", "path": "stamps/celestial_voyage", "title": "Celestial Voyage", "description": "Hot air balloons, starlight, and midnight skies." },
+		{ "id": "weather_elements", "path": "stamps/weather_elements", "title": "Weather & Elements", "description": "Sunbeams, thunderstorms, rainbows, and winter frost." },
+		{ "id": "woodland_animals", "path": "stamps/woodland_animals", "title": "Woodland & Fauna", "description": "Forest foxes, stags, honeybees, and royal swans." },
+		{ "id": "grand_travel", "path": "stamps/grand_travel", "title": "Grand Expedition", "description": "Compasses, steam trains, galleons, and vintage aviators." },
+		{ "id": "cosmic_universe", "path": "stamps/cosmic_universe", "title": "Cosmic Universe", "description": "Planets, rockets, shooting stars, and distant galaxies." }
+	]
+}

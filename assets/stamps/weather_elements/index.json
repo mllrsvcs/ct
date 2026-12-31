@@ -1,0 +1,6 @@
+[
+	{ "name": "w_sunny_cloud", "label": "Sun & Cloud", "rarity": "common", "tags": ["weather", "sun", "cloud"] },
+	{ "name": "w_rainbow_rain", "label": "Prism Shower", "rarity": "common", "tags": ["weather", "rainbow", "rain"] },
+	{ "name": "w_storm_lightning", "label": "Midnight Thunder", "rarity": "rare", "tags": ["weather", "storm", "lightning"] },
+	{ "name": "w_frost_snowflake", "label": "Crystal Frost", "rarity": "rare", "tags": ["weather", "snow", "winter"] }
+]

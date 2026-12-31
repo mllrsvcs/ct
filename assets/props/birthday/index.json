@@ -1,0 +1,18 @@
+[
+	{ "name": "birthday_cake", "label": "Birthday Cake", "tags": ["birthday", "cake", "candles", "party"], "widthPct": 42, "anchorY": "bottom" },
+	{ "name": "cherry_cupcake", "label": "Cherry Cupcake", "tags": ["birthday", "cupcake", "sweet"], "widthPct": 28, "anchorY": "bottom" },
+	{ "name": "gold_star_balloon", "label": "Gold Star Balloon", "tags": ["birthday", "balloon", "star", "gold"], "widthPct": 32 },
+	{ "name": "party_hat", "label": "Party Hat", "tags": ["birthday", "hat", "party"], "widthPct": 28 },
+	{ "name": "pennant_garland", "label": "Pennant Garland", "tags": ["birthday", "garland", "banner", "party"], "widthPct": 98, "anchorY": "top" },
+	{ "name": "round_gift_box", "label": "Emerald Gift Box", "tags": ["birthday", "gift", "present"], "widthPct": 32, "anchorY": "bottom" },
+	{ "name": "present_stack", "label": "Gift Stack", "tags": ["birthday", "presents", "gifts"], "widthPct": 38, "anchorY": "bottom" },
+	{ "name": "confetti_envelope", "label": "Confetti Envelope", "tags": ["birthday", "confetti", "card", "party"], "widthPct": 36 },
+	{ "name": "anniversary_trophy", "label": "Milestone Trophy", "tags": ["anniversary", "trophy", "gold", "celebration"], "widthPct": 32, "anchorY": "bottom" },
+	{ "name": "brass_candlestick", "label": "Taper Candle", "tags": ["anniversary", "candle", "dinner", "gold"], "widthPct": 24, "anchorY": "bottom" },
+	{ "name": "confetti_cannon", "label": "Confetti Cannon", "tags": ["birthday", "party", "confetti"], "widthPct": 38 },
+	{ "name": "balloon_bouquet", "label": "Balloon Bouquet", "tags": ["birthday", "balloons", "party"], "widthPct": 40 },
+	{ "name": "teddy_bear", "label": "Ribbon Teddy", "tags": ["birthday", "bear", "cute", "gift"], "widthPct": 34, "anchorY": "bottom" },
+	{ "name": "cake_stand", "label": "Tiered Cake Stand", "tags": ["birthday", "tea", "sweets", "party"], "widthPct": 38, "anchorY": "bottom" },
+	{ "name": "rosette_badge", "label": "Celebration Rosette", "tags": ["anniversary", "badge", "award", "milestone"], "widthPct": 30 },
+	{ "name": "star_wand", "label": "Golden Star Wand", "tags": ["birthday", "magic", "star", "wish"], "widthPct": 34 }
+]

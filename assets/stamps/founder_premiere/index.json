@@ -1,0 +1,6 @@
+[
+	{ "name": "theater_mask", "label": "Grand Theater Mask", "rarity": "common", "tags": ["theater", "mask"] },
+	{ "name": "fireworks", "label": "Opening Fireworks", "rarity": "founder", "tags": ["fireworks", "new year"] },
+	{ "name": "golden_crown", "label": "Royal Premiere Crown", "rarity": "rare", "tags": ["crown", "royal"] },
+	{ "name": "red_rose", "label": "Crimson Rose", "rarity": "common", "tags": ["rose", "flower"] }
+]
